@@ -1,5 +1,7 @@
 # Semantic Car Recommendation Chatbot (RAG & FAISS)
 
+https://colab.research.google.com/drive/1jIuUba1e5j2ktFpnxp9UhRmybSZWoPaK?usp=sharing
+
 This repository contains a **Retrieval-Augmented Semantic Recommendation Chatbot** designed to help users search, filter, and find cars based on natural language queries. 
 
 By leveraging advanced natural language processing (NLP), semantic embeddings, and vector similarity search, the chatbot understands user intent (e.g., *"best mileage car under 10 lakh"*) and retrieves the most relevant matches from a comprehensive car dataset.
